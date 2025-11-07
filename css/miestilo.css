@@ -1,0 +1,30 @@
+body {
+    background-color: beige;
+}
+
+ .background_image {
+    background-image: url('../img/agua.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 50px;
+    height:500px;
+   color: white;
+   text-align: center;
+}
+
+.margins{
+    margin-top: 50px;
+    margin-bottom: 50px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+.iconos{
+    color: blue;
+    text-align: center;
+}
+
+.fondo_clarito{
+    background-color: rgb(241, 241, 255);
+}
+
